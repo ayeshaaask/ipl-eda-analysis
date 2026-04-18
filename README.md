@@ -71,8 +71,8 @@ ipl-eda-analysis/
 │
 ├── README.md
 ├── data/
-│   ├── matches.csv                  # Match-level dataset
-│   └── deliveries.csv               # Ball-by-ball dataset
+│   ├── matches.csv(1)                  # Match-level dataset
+│   └── deliveries.csv(1)               # Ball-by-ball dataset
 │
 ├── notebook/
 │   └── IPL_EDA_Project.ipynb        # Main analysis notebook
